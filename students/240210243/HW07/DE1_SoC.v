@@ -1,3 +1,4 @@
+`timescale 1ms/1us
 module DE1_SoC(KEY_N,LEDR,HEX0_N);
 	input [3:0] KEY_N;
 	output [9:0] LEDR;
