@@ -1,6 +1,7 @@
 module cd4511(A,B,C,D,a,b,c,d,e,f,g);
 	input A,B,C,D;
 	output reg a,b,c,d,e,f,g;
+
 	always@(A or B or C or D)
 	begin
 		case({D,C,B,A})
